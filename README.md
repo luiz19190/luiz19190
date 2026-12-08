@@ -79,7 +79,7 @@ I take raw data as far as a decision someone can act on. In my final project I a
 <p><a href="https://www.luiz-data.com/work"><b>All ten case studies, in English and Portuguese, on luiz-data.com</b></a></p>
 
 ## GitHub in numbers
-</p>
+
 <p align="center">
   <img width="100%" src="https://ghchart.rshah.org/1f4224/luiz19190" alt="Contribution chart">
 </p>
