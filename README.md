@@ -79,9 +79,6 @@ I take raw data as far as a decision someone can act on. In my final project I a
 <p><a href="https://www.luiz-data.com/work"><b>All ten case studies, in English and Portuguese, on luiz-data.com</b></a></p>
 
 ## GitHub in numbers
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=luiz19190&hide_border=true&border_radius=0&background=F2E7D1&stroke=D8CCB2&ring=1F4224&fire=A3472B&currStreakNum=141A15&sideNums=141A15&currStreakLabel=1F4224&sideLabels=1F4224&dates=4A5A4D" alt="GitHub streak">
 </p>
 <p align="center">
   <img width="100%" src="https://ghchart.rshah.org/1f4224/luiz19190" alt="Contribution chart">
