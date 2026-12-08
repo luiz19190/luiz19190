@@ -1,26 +1,12 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Luiz Trajano, Data Analyst in Porto. SQL, Python, Tableau." width="100%">
+  <a href="https://www.luiz-data.com"><img src="assets/hero.svg" width="100%" alt="Luiz Trajano. Data analyst in Porto. I clean, analyze and present data with SQL, Python, Excel, A/B testing and Tableau. 14 TripleTen sprints, Portuguese and English, 10 public projects."></a>
 </p>
 
 <p align="center">
-  <a href="https://www.luiz-data.com"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=4CC38A&center=true&vCenter=true&width=700&lines=SELECT+insight+FROM+raw_data%3B;Raw+data+becomes+a+decision.;Cohorts+%C2%B7+funnels+%C2%B7+churn+%C2%B7+repurchase;Every+number+checked+in+the+notebook.;Open+to+work+%E2%80%94+Porto+%26+remote" alt="Typing animation"></a>
+  <a href="https://www.luiz-data.com"><img src="https://img.shields.io/badge/luiz--data.com-A3472B?style=for-the-badge&logo=googlechrome&logoColor=F2E7D1" alt="Portfolio: luiz-data.com"></a>
+  <a href="https://www.linkedin.com/in/luiz-antonio-trajano/"><img src="https://img.shields.io/badge/LinkedIn-Luiz%20Trajano-1F4224?style=for-the-badge&labelColor=183519" alt="LinkedIn: Luiz Trajano"></a>
+  <a href="https://www.instagram.com/luiz.data/"><img src="https://img.shields.io/badge/Instagram-%40luiz.data-1F4224?style=for-the-badge&logo=instagram&logoColor=F2E7D1&labelColor=183519" alt="Instagram: @luiz.data"></a>
 </p>
-
-<p align="center">
-  <a href="https://www.luiz-data.com"><img src="https://img.shields.io/badge/Portfolio-luiz--data.com-4cc38a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/luiz-antonio-trajano/"><img src="https://img.shields.io/badge/LinkedIn-Luiz%20Trajano-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.instagram.com/luiz.data/"><img src="https://img.shields.io/badge/Instagram-@luiz.data-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://public.tableau.com/views/RecompraOlist-ProjetoFinal/Painel1?:language=pt-BR&:showVizHome=no&:display_count=n&:origin=viz_share_link"><img src="https://img.shields.io/badge/Tableau%20Public-Live%20dashboard-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau Public"></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=luiz19190&label=profile%20views&color=4cc38a&style=flat-square" alt="Profile views">
-  <img src="https://img.shields.io/badge/status-open%20to%20work-4cc38a?style=flat-square" alt="Open to work">
-  <img src="https://img.shields.io/badge/based%20in-Porto%2C%20Portugal-8b949e?style=flat-square" alt="Porto, Portugal">
-  <img src="https://img.shields.io/badge/languages-PT%20%C2%B7%20EN-8b949e?style=flat-square" alt="PT and EN">
-</p>
-
-<img src="assets/numbers.svg" alt="10 projects, 58,139 customers, 240,887 events, 83.0% of churners found" width="100%">
 
 ## About me
 
@@ -29,7 +15,7 @@ luiz = {
     "role":       "Data Analyst",
     "based_in":   "Porto, Portugal",
     "certified":  "TripleTen Data Analyst (2026)",
-    "stack":      ["SQL", "Python", "pandas", "SciPy", "scikit-learn", "Tableau"],
+    "stack":      ["SQL", "Python", "pandas", "SciPy", "scikit-learn", "Excel", "Tableau"],
     "loves":      ["cohorts", "A/B tests", "funnels", "churn", "repurchase"],
     "background": ["Systems Development diploma", "logistics at Lidl Portugal", "semi-pro basketball"],
     "speaks":     ["Portuguese", "English"],
@@ -37,30 +23,31 @@ luiz = {
 }
 ```
 
-I turn raw data into decisions. In my final project I asked why only **2.01%** of 58,139 Olist first-time buyers came back within 180 days, and found that a late first delivery turns **75.63%** of ratings into 1 to 3, against 18.17% on time. Every project I publish ends in a recommendation someone can act on, and every number in it is checked in the notebook.
+I take raw data as far as a decision someone can act on. In my final project I asked why only 2.01% of 58,139 Olist first-time buyers came back within 180 days. A late first delivery turned 75.63% of ratings into 1 to 3 stars, against 18.17% when the order arrived on time. Every number in my case studies is checked in the notebook it came from.
 
-<sub>🇵🇹 Analista de dados no Porto. Dez projetos públicos do programa Data Analyst da TripleTen, do notebook ao dashboard. Aberto a vagas no Porto e em remoto.</sub>
+<sub lang="pt">Analista de dados no Porto. Dez projetos públicos do programa Data Analyst da TripleTen, do notebook ao dashboard. Aberto a vagas no Porto e em remoto, e a projetos freelance.</sub>
 
 ## How I work
 
-<img src="assets/workflow.svg" alt="Question, data, SQL and Python, test, dashboard, decision" width="100%">
+<img src="assets/workflow.svg" width="100%" alt="How I work: question, data, SQL and Python, statistical test, dashboard, decision.">
 
 ## Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,postgres,git,github,vscode&theme=dark" alt="Python, PostgreSQL, Git, GitHub, VS Code">
-</p>
-<p>
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
-  <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy">
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau">
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" alt="Plotly">
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square" alt="Seaborn">
-  <img src="https://img.shields.io/badge/BeautifulSoup-scraping-8b949e?style=flat-square" alt="BeautifulSoup">
+  <img src="https://img.shields.io/badge/SQL-1F4224?style=flat-square&logo=postgresql&logoColor=F2E7D1" alt="SQL">
+  <img src="https://img.shields.io/badge/Python-1F4224?style=flat-square&logo=python&logoColor=F2E7D1" alt="Python">
+  <img src="https://img.shields.io/badge/pandas-1F4224?style=flat-square&logo=pandas&logoColor=F2E7D1" alt="pandas">
+  <img src="https://img.shields.io/badge/NumPy-1F4224?style=flat-square&logo=numpy&logoColor=F2E7D1" alt="NumPy">
+  <img src="https://img.shields.io/badge/SciPy-1F4224?style=flat-square&logo=scipy&logoColor=F2E7D1" alt="SciPy">
+  <img src="https://img.shields.io/badge/scikit--learn-1F4224?style=flat-square&logo=scikitlearn&logoColor=F2E7D1" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/Excel-1F4224?style=flat-square" alt="Excel">
+  <img src="https://img.shields.io/badge/Tableau-1F4224?style=flat-square&logo=tableau&logoColor=F2E7D1" alt="Tableau">
+  <img src="https://img.shields.io/badge/Jupyter-1F4224?style=flat-square&logo=jupyter&logoColor=F2E7D1" alt="Jupyter">
+  <img src="https://img.shields.io/badge/Streamlit-1F4224?style=flat-square&logo=streamlit&logoColor=F2E7D1" alt="Streamlit">
+  <img src="https://img.shields.io/badge/Plotly-1F4224?style=flat-square&logo=plotly&logoColor=F2E7D1" alt="Plotly">
+  <img src="https://img.shields.io/badge/Seaborn-1F4224?style=flat-square" alt="Seaborn">
+  <img src="https://img.shields.io/badge/BeautifulSoup-1F4224?style=flat-square" alt="BeautifulSoup">
+  <img src="https://img.shields.io/badge/Git-1F4224?style=flat-square&logo=git&logoColor=F2E7D1" alt="Git">
 </p>
 
 <details>
@@ -71,7 +58,7 @@ I turn raw data into decisions. In my final project I asked why only **2.01%** o
 | Area | Methods |
 |---|---|
 | Statistics | Welch and Student t-tests, Mann-Whitney U, chi-square, z-tests for proportions, Holm and Bonferroni corrections, statistical power, 95% intervals |
-| Product and marketing | Cohort analysis, LTV, CAC, ROMI, DAU/WAU/MAU, retention, sales funnels, A/A/B tests, ICE and RICE prioritisation |
+| Product and marketing | Cohort analysis, LTV, CAC, ROMI, DAU/WAU/MAU, retention, sales funnels, A/A/B tests, ICE and RICE prioritization |
 | Machine learning | Logistic regression, random forest, stratified splits, precision and recall, leakage tests, K-Means with dendrogram and silhouette |
 | SQL | CTEs, window functions (RANK, SUM OVER), joins with integrity checks |
 | Data collection | Web scraping with requests and BeautifulSoup |
@@ -80,33 +67,27 @@ I turn raw data into decisions. In my final project I asked why only **2.01%** o
 
 ## Featured projects
 
-| | Project | What it found | Stack |
-|:-:|---|---|---|
-| 🛒 | [**Customer repurchase at Olist**](https://github.com/luiz19190/Sprint-14-Projeto-final) · [live dashboard](https://public.tableau.com/views/RecompraOlist-ProjetoFinal/Painel1?:language=pt-BR&:showVizHome=no&:display_count=n&:origin=viz_share_link) | 2.01% of 58,139 first-time buyers return in 180 days; late delivery drives low ratings; five hypotheses with Holm and power | Python · SciPy · Tableau |
-| 🧪 | [**A/B test and SQL**](https://github.com/luiz19190/Sprint-14-Projeto-final) | A recommender below control at every funnel step; a five-table SQL analysis with CTEs and window functions | SQL · Python |
-| 🏋️ | [**Gym churn prediction**](https://github.com/luiz19190/Sprint-13-Churn-model-fitness) | The model finds 83.0% of the customers who leave; five segments with churn from 2.2% to 52.6% | scikit-learn · pandas |
-| 📺 | [**Trending YouTube dashboard**](https://github.com/luiz19190/Sprint-12-Dashboard-YouTube-Tableau) · [live dashboard](https://public.tableau.com/views/VdeosemaltanoYouTubeSterlingDraperSprint12/DashboarddeApresentao) | 12,343 daily records in 5 countries, and the three data caveats that change how it reads | Tableau · pandas |
-| 🔻 | [**Sales funnel and A/A/B test**](https://github.com/luiz19190/Sprint-11-Projeto-integrado-2) | Where an app loses users on the way to payment, from 240,887 events; 20 z-tests with Bonferroni | Python · SciPy |
-| ⚖️ | [**Business decisions (A/B)**](https://github.com/luiz19190/Sprint-9-Tomando-decisoes-de-negocios) | One US$19,920.40 order created the average-order lift; only conversion held (+16.0%) | pandas · SciPy |
+<p>
+  <a href="https://www.luiz-data.com/work/sprint-14"><img src="assets/card-sprint-14.svg" alt="Customer repurchase at Olist, sprint 14 final project: 75.63% of ratings land between 1 and 3 when the first delivery is late. Python, SciPy, Tableau."></a>
+  <a href="https://www.luiz-data.com/work/sprint-14-parte-2"><img src="assets/card-sprint-14-parte-2.svg" alt="A/B test and SQL, sprint 14 part 2: 55.64% reached the product page in group B, against 64.77% in group A. Python, SciPy, PostgreSQL."></a>
+  <a href="https://www.luiz-data.com/work/sprint-13"><img src="assets/card-sprint-13.svg" alt="Gym churn and customer segments, sprint 13: 52.6% of low-engagement customers left within the month, against 2.2% on annual contracts. scikit-learn, pandas."></a>
+  <a href="https://www.luiz-data.com/work/sprint-12"><img src="assets/card-sprint-12.svg" alt="Trending YouTube dashboard, sprint 12: 27.9% of all trending video-days belong to Entertainment. Tableau, pandas."></a>
+  <a href="https://www.luiz-data.com/work/sprint-11"><img src="assets/card-sprint-11.svg" alt="Sales funnel and A/A/B test, sprint 11: 45.51% of users go from the first event to payment. Python, SciPy, Plotly."></a>
+  <a href="https://www.luiz-data.com/work/sprint-9"><img src="assets/card-sprint-9.svg" alt="Business decisions (A/B), sprint 9: +16.0% conversion for group B, with no one-off event behind it. pandas, SciPy."></a>
+</p>
 
-<p align="center"><a href="https://www.luiz-data.com"><b>All ten case studies, in English and Portuguese → luiz-data.com</b></a></p>
+<p><a href="https://www.luiz-data.com/work"><b>All ten case studies, in English and Portuguese, on luiz-data.com</b></a></p>
 
 ## GitHub in numbers
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=luiz19190&show_icons=true&hide_border=true&theme=transparent&title_color=4cc38a&icon_color=4cc38a&text_color=8b949e&rank_icon=github" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luiz19190&layout=compact&hide_border=true&theme=transparent&title_color=4cc38a&text_color=8b949e" alt="Top languages">
+  <img src="https://streak-stats.demolab.com?user=luiz19190&hide_border=true&border_radius=0&background=F2E7D1&stroke=D8CCB2&ring=1F4224&fire=A3472B&currStreakNum=141A15&sideNums=141A15&currStreakLabel=1F4224&sideLabels=1F4224&dates=4A5A4D" alt="GitHub streak">
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=luiz19190&hide_border=true&theme=transparent&ring=4cc38a&fire=4cc38a&currStreakLabel=4cc38a&sideLabels=8b949e&dates=8b949e&currStreakNum=8b949e&sideNums=8b949e" alt="GitHub streak">
+  <img width="100%" src="https://ghchart.rshah.org/1f4224/luiz19190" alt="Contribution chart">
 </p>
 <p align="center">
-  <img width="100%" src="https://ghchart.rshah.org/4cc38a/luiz19190" alt="Contribution chart">
+  <img width="100%" src="https://raw.githubusercontent.com/luiz19190/luiz19190/output/snake.svg" alt="Contribution snake eating my commits">
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luiz19190/luiz19190/output/snake-dark.svg">
-  <img alt="Contribution snake eating my commits" src="https://raw.githubusercontent.com/luiz19190/luiz19190/output/snake.svg">
-</picture>
-
-<p align="center"><sub>Porto, Portugal · <a href="https://www.luiz-data.com">luiz-data.com</a> · Open to Data Analyst and BI roles</sub></p>
+<a href="https://www.luiz-data.com/#contact"><img src="assets/footer.svg" width="100%" alt="Got data to analyze? A role or a freelance project, I reply by email. Get in touch on luiz-data.com."></a>
